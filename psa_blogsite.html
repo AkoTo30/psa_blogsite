@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OJT Journey at PSA Region XIII - Caraga</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #059669 0%, #10b981 50%, #34d399 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-emerald-600 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">PSA</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-900">OJT Experience</h1>
+                        <p class="text-sm text-gray-600">PSA Region XIII - Caraga</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-emerald-600 font-medium transition-colors">Home</a>
+                    <a href="#experiences" class="text-gray-700 hover:text-emerald-600 font-medium transition-colors">Experiences</a>
+                    <a href="#learnings" class="text-gray-700 hover:text-emerald-600 font-medium transition-colors">Learnings</a>
+                    <a href="#reflection" class="text-gray-700 hover:text-emerald-600 font-medium transition-colors">Reflection</a>
+                </nav>
+                <button class="md:hidden p-2 rounded-md text-gray-700 hover:bg-gray-100">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-6xl font-bold mb-6">My OJT Journey</h2>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Documenting my on-the-job training experience at PSA Region XIII - Caraga, where I learned about statistics, data collection, and public service</p>
+            <button onclick="document.getElementById('experiences').scrollIntoView({behavior: 'smooth'})" class="bg-white text-emerald-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+                Read My Story
+            </button>
+        </div>
+    </section>
+
+    <!-- OJT Overview -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-bold text-center text-gray-900 mb-12">My OJT at a Glance</h3>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center p-6 bg-emerald-50 rounded-lg">
+                    <div class="text-3xl font-bold text-emerald-600 mb-2">240</div>
+                    <p class="text-gray-700">Hours Completed</p>
+                </div>
+                <div class="text-center p-6 bg-emerald-50 rounded-lg">
+                    <div class="text-3xl font-bold text-emerald-600 mb-2">8</div>
+                    <p class="text-gray-700">Weeks Duration</p>
+                </div>
+                <div class="text-center p-6 bg-emerald-50 rounded-lg">
+                    <div class="text-3xl font-bold text-emerald-600 mb-2">5</div>
+                    <p class="text-gray-700">Departments Rotated</p>
+                </div>
+                <div class="text-center p-6 bg-emerald-50 rounded-lg">
+                    <div class="text-3xl font-bold text-emerald-600 mb-2">15+</div>
+                    <p class="text-gray-700">Skills Learned</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OJT Experiences -->
+    <section id="experiences" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-bold text-center text-gray-900 mb-12">My OJT Experiences</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Experience 1 -->
+                <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover cursor-pointer" onclick="openArticle('article1')">
+                    <div class="h-48 bg-gradient-to-r from-emerald-400 to-emerald-600 flex items-center justify-center">
+                        <span class="text-white text-6xl">📋</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-sm text-emerald-600 font-semibold">WEEK 1-2</span>
+                        <h4 class="text-xl font-bold text-gray-900 mt-2 mb-3">Orientation and Data Entry Training</h4>
+                        <p class="text-gray-600 mb-4">My first weeks learning about PSA's mission, statistical processes, and hands-on training with data entry systems and survey forms.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <span>📅 First Two Weeks</span>
+                            <span class="mx-2">•</span>
+                            <span>Foundation Building</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Experience 2 -->
+                <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover cursor-pointer" onclick="openArticle('article2')">
+                    <div class="h-48 bg-gradient-to-r from-emerald-500 to-emerald-700 flex items-center justify-center">
+                        <span class="text-white text-6xl">📊</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-sm text-emerald-700 font-semibold">WEEK 3-4</span>
+                        <h4 class="text-xl font-bold text-gray-900 mt-2 mb-3">Census and Survey Operations</h4>
+                        <p class="text-gray-600 mb-4">Participating in actual census activities, learning survey methodologies, and understanding data collection protocols in the field.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <span>📅 Mid-Training</span>
+                            <span class="mx-2">•</span>
+                            <span>Field Experience</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Experience 3 -->
+                <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover cursor-pointer" onclick="openArticle('article3')">
+                    <div class="h-48 bg-gradient-to-r from-emerald-600 to-emerald-800 flex items-center justify-center">
+                        <span class="text-white text-6xl">💻</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-sm text-emerald-800 font-semibold">WEEK 5-6</span>
+                        <h4 class="text-xl font-bold text-gray-900 mt-2 mb-3">Statistical Analysis and Reporting</h4>
+                        <p class="text-gray-600 mb-4">Learning to analyze collected data, create statistical reports, and use various software tools for data processing and visualization.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <span>📅 Advanced Phase</span>
+                            <span class="mx-2">•</span>
+                            <span>Technical Skills</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Experience 4 -->
+                <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover cursor-pointer" onclick="openArticle('article4')">
+                    <div class="h-48 bg-gradient-to-r from-teal-500 to-teal-700 flex items-center justify-center">
+                        <span class="text-white text-6xl">🤝</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-sm text-teal-700 font-semibold">WEEK 7</span>
+                        <h4 class="text-xl font-bold text-gray-900 mt-2 mb-3">Public Service and Community Outreach</h4>
+                        <p class="text-gray-600 mb-4">Assisting in public information campaigns, helping citizens with statistical inquiries, and supporting community data initiatives.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <span>📅 Community Focus</span>
+                            <span class="mx-2">•</span>
+                            <span>Public Service</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Experience 5 -->
+                <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover cursor-pointer" onclick="openArticle('article5')">
+                    <div class="h-48 bg-gradient-to-r from-green-500 to-green-700 flex items-center justify-center">
+                        <span class="text-white text-6xl">🎯</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-sm text-green-700 font-semibold">WEEK 8</span>
+                        <h4 class="text-xl font-bold text-gray-900 mt-2 mb-3">Final Project and Presentation</h4>
+                        <p class="text-gray-600 mb-4">Completing my capstone project on regional statistics, presenting findings to supervisors, and reflecting on the entire OJT experience.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <span>📅 Final Week</span>
+                            <span class="mx-2">•</span>
+                            <span>Culmination</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Experience 6 -->
+                <article class="bg-white rounded-lg shadow-md overflow-hidden card-hover cursor-pointer" onclick="openArticle('article6')">
+                    <div class="h-48 bg-gradient-to-r from-emerald-300 to-emerald-500 flex items-center justify-center">
+                        <span class="text-white text-6xl">🌟</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-sm text-emerald-600 font-semibold">REFLECTION</span>
+                        <h4 class="text-xl font-bold text-gray-900 mt-2 mb-3">Key Learnings and Personal Growth</h4>
+                        <p class="text-gray-600 mb-4">Reflecting on the skills gained, professional relationships built, and how this experience shaped my understanding of statistics and public service.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <span>📅 Overall Journey</span>
+                            <span class="mx-2">•</span>
+                            <span>Personal Growth</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills and Learnings -->
+    <section id="learnings" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-bold text-center text-gray-900 mb-12">Skills and Knowledge Gained</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-gradient-to-br from-emerald-50 to-emerald-100 p-6 rounded-lg border border-emerald-200">
+                    <h4 class="text-lg font-semibold text-emerald-800 mb-3">📊 Statistical Analysis</h4>
+                    <div class="space-y-2 text-sm">
+                        <div>• Data processing and validation</div>
+                        <div>• Statistical software (SPSS, Excel)</div>
+                        <div>• Report generation and visualization</div>
+                        <div>• Trend analysis and interpretation</div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-teal-50 to-teal-100 p-6 rounded-lg border border-teal-200">
+                    <h4 class="text-lg font-semibold text-teal-800 mb-3">📋 Data Collection</h4>
+                    <div class="space-y-2 text-sm">
+                        <div>• Survey design and implementation</div>
+                        <div>• Field data collection techniques</div>
+                        <div>• Quality control procedures</div>
+                        <div>• Interview and enumeration skills</div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-lg border border-green-200">
+                    <h4 class="text-lg font-semibold text-green-800 mb-3">💻 Technical Skills</h4>
+                    <div class="space-y-2 text-sm">
+                        <div>• Database management systems</div>
+                        <div>• Data entry and verification</div>
+                        <div>• Statistical programming basics</div>
+                        <div>• Digital survey platforms</div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-emerald-100 to-emerald-200 p-6 rounded-lg border border-emerald-300">
+                    <h4 class="text-lg font-semibold text-emerald-900 mb-3">🤝 Professional Skills</h4>
+                    <div class="space-y-2 text-sm">
+                        <div>• Public service orientation</div>
+                        <div>• Communication and presentation</div>
+                        <div>• Teamwork and collaboration</div>
+                        <div>• Problem-solving abilities</div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-cyan-50 to-cyan-100 p-6 rounded-lg border border-cyan-200">
+                    <h4 class="text-lg font-semibold text-cyan-800 mb-3">📈 Research Methods</h4>
+                    <div class="space-y-2 text-sm">
+                        <div>• Research design principles</div>
+                        <div>• Sampling techniques</div>
+                        <div>• Data quality assessment</div>
+                        <div>• Statistical inference methods</div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-lime-50 to-lime-100 p-6 rounded-lg border border-lime-200">
+                    <h4 class="text-lg font-semibold text-lime-800 mb-3">🎯 Project Management</h4>
+                    <div class="space-y-2 text-sm">
+                        <div>• Timeline planning and execution</div>
+                        <div>• Resource coordination</div>
+                        <div>• Progress monitoring</div>
+                        <div>• Deliverable preparation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reflection Section -->
+    <section id="reflection" class="py-16 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl font-bold text-gray-900 mb-8">Personal Reflection</h3>
+            <p class="text-lg text-gray-600 mb-8">
+                My OJT experience at PSA Region XIII - Caraga has been transformative, providing me with invaluable insights into the world of statistics and public service. This journey has not only enhanced my technical skills but also deepened my appreciation for the critical role of accurate data in shaping policies and improving lives.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">💡</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-900 mb-2">Knowledge Gained</h4>
+                    <p class="text-gray-600 text-sm">Deep understanding of statistical processes, data quality, and the importance of accurate information in decision-making</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🌱</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-900 mb-2">Personal Growth</h4>
+                    <p class="text-gray-600 text-sm">Enhanced professional skills, improved confidence, and developed a strong work ethic through real-world experience</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🎯</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-900 mb-2">Career Direction</h4>
+                    <p class="text-gray-600 text-sm">Clearer vision of my future career path and the impact I want to make in the field of statistics and public service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-emerald-600 rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold">PSA</span>
+                        </div>
+                        <span class="font-semibold">PSA Region XIII</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Documenting my transformative OJT journey at the Philippine Statistics Authority Region XIII - Caraga.</p>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Quick Links</h5>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#experiences" class="hover:text-white transition-colors">Experiences</a></li>
+                        <li><a href="#learnings" class="hover:text-white transition-colors">Learnings</a></li>
+                        <li><a href="#reflection" class="hover:text-white transition-colors">Reflection</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">OJT Journey</h5>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Week by Week</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Skills Developed</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Key Projects</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Mentors & Team</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Connect</h5>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-emerald-600 transition-colors">
+                            <span class="text-xs">📘</span>
+                        </a>
+                        <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-emerald-500 transition-colors">
+                            <span class="text-xs">🐦</span>
+                        </a>
+                        <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-emerald-700 transition-colors">
+                            <span class="text-xs">📧</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2023 OJT Experience Blog - PSA Region XIII Caraga. Created with appreciation for my mentors and colleagues.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Article Modal -->
+    <div id="articleModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-6 border-b border-gray-200 flex justify-between items-center">
+                <h3 id="modalTitle" class="text-2xl font-bold text-gray-900"></h3>
+                <button onclick="closeArticle()" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            <div id="modalContent" class="p-6">
+                <!-- Article content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const articles = {
+            article1: {
+                title: "Population Growth Trends in Caraga Region",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-lg text-gray-600 mb-6">The Caraga region has experienced steady population growth over the past decade, with significant implications for regional development and resource allocation.</p>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Key Findings</h4>
+                        <ul class="list-disc pl-6 mb-6 space-y-2">
+                            <li>Regional population increased by 12.3% from 2015 to 2023</li>
+                            <li>Surigao del Norte shows the highest growth rate at 15.2%</li>
+                            <li>Urban areas are experiencing faster growth than rural areas</li>
+                            <li>Youth population (15-24 years) represents 18.5% of total population</li>
+                        </ul>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Provincial Breakdown</h4>
+                        <p class="mb-4">Each province in Caraga shows unique demographic patterns:</p>
+                        <div class="bg-gray-50 p-4 rounded-lg mb-6">
+                            <p><strong>Agusan del Norte:</strong> Steady growth driven by economic opportunities in mining and agriculture</p>
+                            <p><strong>Agusan del Sur:</strong> Moderate growth with focus on sustainable development</p>
+                            <p><strong>Surigao del Norte:</strong> Highest growth rate due to tourism and infrastructure development</p>
+                            <p><strong>Surigao del Sur:</strong> Balanced growth across urban and rural areas</p>
+                            <p><strong>Dinagat Islands:</strong> Smallest but stable population with emerging opportunities</p>
+                        </div>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Implications for Development</h4>
+                        <p class="mb-4">These demographic trends have important implications for regional planning, including infrastructure development, healthcare services, and educational facilities. The PSA continues to monitor these patterns to support evidence-based policy making.</p>
+                    </div>
+                `
+            },
+            article2: {
+                title: "Rice Production Statistics: A Regional Overview",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-lg text-gray-600 mb-6">Rice remains the primary staple crop in Caraga, with production statistics showing both challenges and opportunities for agricultural development.</p>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Production Overview</h4>
+                        <ul class="list-disc pl-6 mb-6 space-y-2">
+                            <li>Total rice production: 847,320 metric tons (2023)</li>
+                            <li>Average yield: 4.2 tons per hectare</li>
+                            <li>Harvested area: 201,743 hectares</li>
+                            <li>Number of rice farmers: 156,890</li>
+                        </ul>
+                        
+                        <div class="bg-green-50 p-6 rounded-lg mb-6">
+                            <h5 class="font-semibold text-green-800 mb-3">Top Rice-Producing Provinces</h5>
+                            <div class="space-y-2">
+                                <div class="flex justify-between"><span>Agusan del Sur:</span><span class="font-medium">312,450 MT</span></div>
+                                <div class="flex justify-between"><span>Agusan del Norte:</span><span class="font-medium">298,120 MT</span></div>
+                                <div class="flex justify-between"><span>Surigao del Sur:</span><span class="font-medium">156,780 MT</span></div>
+                                <div class="flex justify-between"><span>Surigao del Norte:</span><span class="font-medium">67,340 MT</span></div>
+                                <div class="flex justify-between"><span>Dinagat Islands:</span><span class="font-medium">12,630 MT</span></div>
+                            </div>
+                        </div>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Challenges and Opportunities</h4>
+                        <p class="mb-4">While production has remained stable, farmers face challenges including climate variability, pest management, and market access. Government programs focusing on modern farming techniques and irrigation infrastructure show promising results in pilot areas.</p>
+                    </div>
+                `
+            },
+            article3: {
+                title: "Employment Rates and Economic Indicators",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-lg text-gray-600 mb-6">Caraga's economy shows resilience with diverse employment opportunities across agriculture, mining, tourism, and services sectors.</p>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Employment Statistics</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <h5 class="font-semibold text-blue-800 mb-2">Labor Force Participation</h5>
+                                <p class="text-2xl font-bold text-blue-600">68.4%</p>
+                                <p class="text-sm text-gray-600">Of working-age population</p>
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg">
+                                <h5 class="font-semibold text-green-800 mb-2">Employment Rate</h5>
+                                <p class="text-2xl font-bold text-green-600">94.2%</p>
+                                <p class="text-sm text-gray-600">Of labor force employed</p>
+                            </div>
+                        </div>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Employment by Sector</h4>
+                        <ul class="list-disc pl-6 mb-6 space-y-2">
+                            <li><strong>Agriculture, Forestry, Fishing:</strong> 42.1% of employed persons</li>
+                            <li><strong>Services:</strong> 31.8% of employed persons</li>
+                            <li><strong>Industry:</strong> 26.1% of employed persons</li>
+                        </ul>
+                        
+                        <p class="mb-4">The region's strategic location and natural resources continue to attract investments, particularly in sustainable mining, eco-tourism, and agribusiness sectors.</p>
+                    </div>
+                `
+            },
+            article4: {
+                title: "Educational Attainment and Literacy Rates",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-lg text-gray-600 mb-6">Education remains a priority in Caraga, with significant improvements in literacy rates and educational access across all provinces.</p>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Literacy Statistics</h4>
+                        <div class="bg-blue-50 p-6 rounded-lg mb-6">
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                <div class="text-center">
+                                    <p class="text-3xl font-bold text-blue-600">96.8%</p>
+                                    <p class="text-sm text-gray-600">Overall Literacy Rate</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-3xl font-bold text-green-600">97.2%</p>
+                                    <p class="text-sm text-gray-600">Youth Literacy (15-24)</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-3xl font-bold text-purple-600">94.1%</p>
+                                    <p class="text-sm text-gray-600">Adult Literacy (25+)</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Educational Attainment</h4>
+                        <ul class="list-disc pl-6 mb-6 space-y-2">
+                            <li>Elementary Graduate: 28.3%</li>
+                            <li>High School Graduate: 31.7%</li>
+                            <li>College Graduate: 18.9%</li>
+                            <li>Post-Graduate: 3.2%</li>
+                        </ul>
+                        
+                        <p class="mb-4">The region has made substantial progress in reducing educational disparities between urban and rural areas, with targeted programs improving access to quality education in remote communities.</p>
+                    </div>
+                `
+            },
+            article5: {
+                title: "Healthcare Access and Health Statistics",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-lg text-gray-600 mb-6">Caraga's healthcare system continues to expand, with improved access to medical services and better health outcomes across the region.</p>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Healthcare Infrastructure</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <h5 class="font-semibold mb-3">Medical Facilities</h5>
+                                <ul class="space-y-2 text-sm">
+                                    <li>Regional Hospitals: 5</li>
+                                    <li>Provincial Hospitals: 8</li>
+                                    <li>District Hospitals: 12</li>
+                                    <li>Rural Health Units: 67</li>
+                                    <li>Barangay Health Stations: 1,234</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold mb-3">Healthcare Personnel</h5>
+                                <ul class="space-y-2 text-sm">
+                                    <li>Doctors: 892</li>
+                                    <li>Nurses: 2,156</li>
+                                    <li>Midwives: 1,789</li>
+                                    <li>Dentists: 234</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Health Indicators</h4>
+                        <div class="bg-teal-50 p-4 rounded-lg mb-6">
+                            <ul class="space-y-2">
+                                <li><strong>Life Expectancy:</strong> 71.2 years</li>
+                                <li><strong>Infant Mortality Rate:</strong> 18.4 per 1,000 live births</li>
+                                <li><strong>Maternal Mortality Rate:</strong> 89 per 100,000 live births</li>
+                                <li><strong>Immunization Coverage:</strong> 87.3%</li>
+                            </ul>
+                        </div>
+                        
+                        <p class="mb-4">The region has made significant strides in preventive healthcare, with expanded immunization programs and improved maternal and child health services reaching even the most remote communities.</p>
+                    </div>
+                `
+            },
+            article6: {
+                title: "Natural Resources and Environmental Data",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-lg text-gray-600 mb-6">Caraga is blessed with abundant natural resources, from pristine forests to mineral deposits, requiring careful management for sustainable development.</p>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Forest Resources</h4>
+                        <div class="bg-green-50 p-6 rounded-lg mb-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <h5 class="font-semibold text-green-800 mb-2">Forest Cover</h5>
+                                    <p class="text-2xl font-bold text-green-600">1.2M hectares</p>
+                                    <p class="text-sm text-gray-600">64% of total land area</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-green-800 mb-2">Protected Areas</h5>
+                                    <p class="text-2xl font-bold text-green-600">15</p>
+                                    <p class="text-sm text-gray-600">National parks and reserves</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Mineral Resources</h4>
+                        <ul class="list-disc pl-6 mb-6 space-y-2">
+                            <li><strong>Nickel:</strong> Major deposits in Dinagat Islands and Surigao provinces</li>
+                            <li><strong>Gold:</strong> Significant mining operations in Surigao del Norte</li>
+                            <li><strong>Iron ore:</strong> Substantial reserves across the region</li>
+                            <li><strong>Chromite:</strong> Found in various locations</li>
+                        </ul>
+                        
+                        <h4 class="text-xl font-semibold text-gray-900 mb-4">Biodiversity</h4>
+                        <p class="mb-4">The region hosts numerous endemic species and serves as a critical habitat for wildlife conservation. Environmental monitoring programs track ecosystem health and guide sustainable resource management practices.</p>
+                        
+                        <div class="bg-yellow-50 p-4 rounded-lg">
+                            <p class="text-sm"><strong>Conservation Note:</strong> Balancing economic development with environmental protection remains a key priority, with ongoing initiatives promoting sustainable mining and eco-tourism.</p>
+                        </div>
+                    </div>
+                `
+            }
+        };
+
+        function openArticle(articleId) {
+            const article = articles[articleId];
+            if (article) {
+                document.getElementById('modalTitle').textContent = article.title;
+                document.getElementById('modalContent').innerHTML = article.content;
+                document.getElementById('articleModal').classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeArticle() {
+            document.getElementById('articleModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('articleModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeArticle();
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9872212057ecdb24',t:'MTc1OTIxODYyNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
